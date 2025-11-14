@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+travel_venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+pip_install.log
+
+# Environment variables
+.env
+.env.local
+
+# Model files (if large)
+*.pkl
+*.h5
+*.model
+
+# Data files (optional - uncomment if you don't want to track data)
+# data/*.csv
+# data/*.json
+
